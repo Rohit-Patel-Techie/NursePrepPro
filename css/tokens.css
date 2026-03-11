@@ -1,0 +1,37 @@
+:root {
+  --c-bg: #07090f;
+  --c-surface: #0e1320;
+  --c-card: #131b2e;
+  --c-raised: #1a2440;
+  --c-border: #1f2e4a;
+  --c-border-hi: #2a3f68;
+  --c-teal: #00d4b1;
+  --c-teal-dim: #00a98e;
+  --c-teal-ghost: rgba(0,212,177,0.12);
+  --c-teal-glow: rgba(0,212,177,0.25);
+  --c-blue: #4f8ef7;
+  --c-blue-ghost: rgba(79,142,247,0.12);
+  --c-amber: #fbbf24;
+  --c-amber-ghost: rgba(251,191,36,0.12);
+  --c-rose: #fb4b6e;
+  --c-rose-ghost: rgba(251,75,110,0.12);
+  --c-green: #34d399;
+  --c-green-ghost: rgba(52,211,153,0.12);
+  --c-purple: #c084fc;
+  --c-violet: #818cf8;
+  --c-text: #eef2ff;
+  --c-text-2: #8899bb;
+  --c-text-3: #4a5f84;
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 16px;
+  --r-xl: 22px;
+  --r-2xl: 32px;
+  --ease: cubic-bezier(0.4,0,0.2,1);
+  --dur: 0.18s;
+  --font: 'Plus Jakarta Sans', sans-serif;
+  --mono: 'JetBrains Mono', monospace;
+  --tap-min: 44px;
+  --header-h: 58px;
+  --bottom-nav-h: 68px;
+}
