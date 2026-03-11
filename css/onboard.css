@@ -1,0 +1,33 @@
+#view-onboard { min-height: 100vh; display: flex; flex-direction: column; }
+.onboard-hero {
+  background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(0,212,177,0.15) 0%, transparent 70%);
+  padding: 3rem 1.5rem 2rem; text-align: center; flex-shrink: 0;
+}
+.onboard-logo-wrap {
+  width: 80px; height: 80px; border-radius: var(--r-xl); margin: 0 auto 1.25rem;
+  background: linear-gradient(135deg, var(--c-teal), var(--c-blue));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 2rem; box-shadow: 0 8px 32px var(--c-teal-glow);
+}
+.onboard-tagline { color: var(--c-text-2); margin-top: 0.5rem; }
+.onboard-form-wrap {
+  background: var(--c-card); border-radius: var(--r-xl) var(--r-xl) 0 0;
+  padding: 2rem 1.5rem; flex: 1;
+}
+@media(min-width: 600px) {
+  #view-onboard { align-items: center; justify-content: center; padding: 2rem; }
+  .onboard-hero { padding: 2rem; }
+  .onboard-form-wrap {
+    border-radius: var(--r-xl); max-width: 480px; width: 100%; flex: none;
+    border: 1.5px solid var(--c-border);
+  }
+}
+.onboard-welcome { font-size: 1.5rem; font-weight: 700; margin-bottom: 0.25rem; }
+.onboard-sub { color: var(--c-text-2); font-size: 0.875rem; margin-bottom: 1.5rem; }
+.onboard-divider { display: flex; align-items: center; gap: 0.75rem; margin: 1.25rem 0; }
+.onboard-divider::before,
+.onboard-divider::after { content: ''; flex: 1; height: 1px; background: var(--c-border); }
+.onboard-divider span { font-size: 0.75rem; color: var(--c-text-3); white-space: nowrap; }
+.onboard-switch { text-align: center; margin-top: 1.25rem; font-size: 0.875rem; color: var(--c-text-2); }
+.onboard-switch a { color: var(--c-teal); font-weight: 600; cursor: pointer; }
+.onboard-switch a:hover { text-decoration: underline; }
